@@ -4,6 +4,7 @@ import { Footer } from './components/Footer.jsx'
 import { Home } from './pages/Home.jsx'
 import { AboutPage } from './pages/AboutPage.jsx'
 import { CoursesPage } from './pages/CoursesPage.jsx'
+import { ChatWidget } from './components/ChatWidget.jsx'
 import { ThemeProvider } from './contexts/ThemeProvider.jsx'
 import './App.css'
 
@@ -20,6 +21,7 @@ function App() {
           </Routes>
         </main>
         <Footer />
+        <ChatWidget />
       </BrowserRouter>
     </ThemeProvider>
   )

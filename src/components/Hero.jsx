@@ -32,7 +32,7 @@ export function Hero() {
               <AppButton
                 color="outline-primary"
                 download="Abed-Khan-Noori-CV.pdf"
-                href="/Abed-Khan-Noori-CV.pdf"
+                href="/project-previews/Abed-Khan-Noori-CV.pdf"
                 size="md"
               >
                 <Download aria-hidden="true" className="me-2" size={18} />
